@@ -1,0 +1,6 @@
+metric,test,test_statistic,p_value,interpretation
+Assignment city balance,Chi-square test,2.4061572696258606,0.4924894781041237,City allocation balanced; no evidence of imbalance.
+Night conversion,Two-proportion z-test,0.8829530875942434,0.377261618679841,Difference 0.353 percentage points; 95% CI -0.431 to 1.137 pp.
+Night orders per assigned user,Welch t-test,,1.6609750493178342e-10,Mean difference 0.0966; 95% CI 0.0670 to 0.1262.
+Order AOV,Welch t-test,,0.7071809123366546,Mean difference INR 0.99; 95% CI INR -4.19 to INR 6.18.
+Contribution margin per order,Welch t-test,,<1e-16,Mean difference INR -24.70; 95% CI INR -25.86 to INR -23.54.

@@ -1,0 +1,3 @@
+Cleaned and analyzed 340,249 raw order rows to evaluate Zippto's late-night delivery economics across four cities.
+Includes all 12 business answers with SQL, data-quality audit, unit economics, free-delivery experiment analysis, four-week directional forecast and CFO recommendation.
+Built a Streamlit dashboard with city, time-period and week filters; source data, reproducible Python, SQL and public-ready report are included.

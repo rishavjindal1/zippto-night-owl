@@ -1,0 +1,6 @@
+metric,value,unit
+Customers with at least one night order,8968.0,customers
+Night customers who also ordered during day,7740.0,customers
+Share of night customers who also ordered during day,86.30686886708297,percent
+Day orders per night customer,3.4391168599464765,orders/customer
+Day orders per customer without night orders,3.9683000139801483,orders/customer
